@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #ffffff;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #000000;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== NAVIGATION ===== */
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MAIN CONTENT ===== */
+main {
+  padding: 20px;
+  background-color: white;
+  margin: 20px;
+  border-radius: 8px;
+  text-decoration-color: #ffffff;
+}
+
+/* Центрування ВСІХ картинок у головних блоках */
+main img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #cbe3ee;
+  color: white;
+}
+
+/* ===== FOOTBALL RULES TITLE ===== */
+.football-rules-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f7f7f7;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-left: 5px solid #ffffff;
+  padding-left: 10px;
+  margin: 15px 0;
+}
+
+/* ===== FOOTBALL VIDEO / IMAGE ===== */
+.football-video {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgb(255, 255, 255);
+  margin: 20px auto;
+}
+
+
+
+
